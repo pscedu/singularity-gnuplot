@@ -1,5 +1,5 @@
 Bootstrap: docker
-From: alpine:edge
+From: alpine:3.19
 
 %labels
     AUTHOR icaoberg
@@ -7,10 +7,10 @@ From: alpine:edge
     SUPPORT help@psc.edu
     WEBSITE http://github.com/icaoberg/singularity-gnuplot
     COPYRIGHT Copyright © 2021-2023 Pittsburgh Supercomputing Center. All Rights Reserved.
-    VERSION 5.4-patch-level-10
+    VERSION 5.4.10
 
 %post
-    apk add --update gnuplot
+    apk add --update gnuplot=5.4.10-r0
 
 %runscript
     gnuplot "$@"
